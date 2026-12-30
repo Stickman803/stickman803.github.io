@@ -301,7 +301,7 @@
             <span class="item-meta">RDNA 2 · HIP · Windows</span>
           </div>
           <p class="item-desc">
-            Bare-metal multi-GPU AMD RDNA 2 inference engine: IR, placement planner, hand-tuned HIP kernels, split execution, and speculative decoding.
+            Bare-metal multi-GPU AMD RDNA 2 inference engine: IR, placement planner, hand-tuned HIP kernels, split execution, speculative decoding, <code>SVEL1</code> warm picture shelf, and a <code>llama.cpp</code> hook running MiniCPM-o 5.5 at 122–126 tok/s on dual RX 6700 XTs.
           </p>
         </li>
         <li class="item">
@@ -337,7 +337,7 @@
             <span class="item-meta">OpenCode plugin</span>
           </div>
           <p class="item-desc">
-            Trims old images and tool output without invalidating a local inference server’s KV prefix cache.
+            Trims old images and tool output and includes an opt-in loopback image server to bypass OpenCode’s 25 MiB base64 cap without invalidating a local server’s KV prefix cache.
           </p>
         </li>
         <li class="item">
@@ -411,7 +411,7 @@
         <li class="upstream-item">
           <a class="upstream-repo" href="https://github.com/trycua/cua">trycua/cua</a>
           <p class="upstream-detail">
-            Parallel Windows background input merged in <a href="https://github.com/trycua/cua/pull/11090">#11090</a>; all-monitor desktop scope (<a href="https://github.com/trycua/cua/pull/11068">#11068</a>) and mixed-plan click-point checks (<a href="https://github.com/trycua/cua/pull/11387">#11387</a>).
+            Parallel Windows background input merged in <a href="https://github.com/trycua/cua/pull/11090">#11090</a>, mixed-plan click-point checks merged in <a href="https://github.com/trycua/cua/pull/11395">#11395</a>; all-monitor desktop scope in <a href="https://github.com/trycua/cua/pull/11068">#11068</a>.
           </p>
         </li>
         <li class="upstream-item">
